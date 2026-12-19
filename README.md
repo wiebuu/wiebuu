@@ -49,7 +49,7 @@ Full-stack developer and founder of [Wiecodes](https://wiecodes.com), based in D
 ## Activity
 
 <p align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=wiebuu&theme=dark&hide_border=true" alt="GitHub streak" width="85%"/>
+  <img src="https://streak-stats.demolab.com/?user=wiebuu&theme=dark&hide_border=true&background=0A0A0B&ring=7C8CFF&fire=7C8CFF&currStreakLabel=F4F4F5" alt="GitHub streak" width="85%"/>
 </p>
 
 <br/>
